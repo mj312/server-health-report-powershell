@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Server Health Report - Sample</title>
+<style>
+body{font-family:'Segoe UI',Arial,sans-serif;font-size:13px;color:#3a4753;background:#f4f6f8;margin:0;padding:14px}
+.p-g{background:#3a8a67;color:#fff;font-weight:bold;font-size:12px;padding:3px 12px;display:inline-block}
+.p-w{background:#b58218;color:#fff;font-weight:bold;font-size:12px;padding:3px 12px;display:inline-block}
+.p-r{background:#bf4438;color:#fff;font-weight:bold;font-size:12px;padding:3px 12px;display:inline-block}
+.d-g{background:#3a8a67;color:#fff;font-weight:bold;padding:3px 10px;display:inline-block}
+.d-w{background:#b58218;color:#fff;font-weight:bold;padding:3px 10px;display:inline-block}
+.d-r{background:#bf4438;color:#fff;font-weight:bold;padding:3px 10px;display:inline-block}
+</style>
+</head>
+<body style="font-family:'Segoe UI',Arial,sans-serif;font-size:13px;color:#3a4753;background:#f4f6f8;margin:0;padding:14px;">
+<a id="Top" name="Top"></a>
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#4a6a8a;margin-bottom:12px">
+<tr><td align="center" style="padding:18px 18px">
+<h1 style="color:#fff;font-size:22px;margin:0 0 6px 0;font-weight:600">Server Health Report - Sample</h1>
+<div style="color:#d3dee9;font-size:13px;margin-bottom:12px">Friday, December 4, 2026</div>
+<div style="color:#fff;font-size:12px;background:rgba(255,255,255,.15);padding:10px 16px;display:inline-block;margin-bottom:12px">
+<strong>Thresholds:</strong> RAM &lt; 15% free =&gt; <span style="color:#ffb4ab;font-weight:bold">RED</span> &nbsp;|&nbsp; Uptime &gt; 365 days =&gt; <span style="color:#ffb4ab;font-weight:bold">RED</span> &nbsp;|&nbsp; Disk thresholds below
+</div>
+<table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td align="center">
+<table cellpadding="0" cellspacing="0" border="0"><tr>
+<td style="padding:8px 20px;background:#3a8a67;color:#fff;font-weight:bold;font-size:13px;text-align:center">Disk Free &gt; 15%</td>
+<td width="12"></td>
+<td style="padding:8px 20px;background:#b58218;color:#fff;font-weight:bold;font-size:13px;text-align:center">Disk Free 5%-15%</td>
+<td width="12"></td>
+<td style="padding:8px 20px;background:#bf4438;color:#fff;font-weight:bold;font-size:13px;text-align:center">Disk Free &lt; 5%</td>
+</tr></table></td></tr></table>
+</td></tr></table>
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#ffffff;margin-bottom:12px;border:1px solid #e1e7ed">
+<tr><td style="padding:12px 18px">
+<h2 style="color:#4a6a8a;font-size:16px;margin:0 0 4px 0">Overview</h2>
+<div style="color:#778592;font-size:12px;margin-bottom:8px">Servers with warning/critical items. Click a server name to jump to its section.</div>
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #e1e7ed">
+<tr><td colspan='2' style='padding:6px 10px;background:#fdf1ef;border-bottom:1px solid #e1e7ed'><span class='p-r'>Remote site report unavailable</span><br><span style='font-size:12px;color:#bf4438'>Remote site status report is missing: RemoteSite_Status.html</span></td></tr>
+<tr><td colspan='2' style='padding:6px 10px;border-bottom:1px solid #e1e7ed'><span class='p-g'>PI backup completed successfully (2026-12-04 02:00)</span></td></tr>
+<tr><td colspan='2' style='padding:6px 10px;color:#778592;font-size:12px;border-bottom:1px solid #e1e7ed'>Time Server Monitor:<br>NTP1: ntp1.example.com, offset: 0.004s<br>NTP2:&nbsp; ntp2.example.com, offset: 0.007s</td></tr>
+<tr><td style='padding:6px 10px;width:200px'><a href='#SRV-APP01' style='font-weight:bold;color:#4a6a8a;text-decoration:none'>SRV-APP01</a></td><td style='padding:6px 10px'><span class='p-w'>D = 12% free</span></td></tr><tr><td style='padding:6px 10px;width:200px'><a href='#SRV-APP01' style='font-weight:bold;color:#4a6a8a;text-decoration:none'>SRV-APP01</a></td><td style='padding:6px 10px'><span class='p-r'>RAM Free = 9.85%</span></td></tr><tr><td style='padding:6px 10px;width:200px'><a href='#SRV-FILE01' style='font-weight:bold;color:#4a6a8a;text-decoration:none'>SRV-FILE01</a></td><td style='padding:6px 10px'><span class='p-r'>E = 3% free</span></td></tr><tr><td style='padding:6px 10px;width:200px'><a href='#SRV-FILE01' style='font-weight:bold;color:#4a6a8a;text-decoration:none'>SRV-FILE01</a></td><td style='padding:6px 10px'><span class='p-r'>Uptime = 412 days</span></td></tr><tr><td style='padding:6px 10px;width:200px'><a href='#SRV-LEGACY01' style='font-weight:bold;color:#4a6a8a;text-decoration:none'>SRV-LEGACY01</a></td><td style='padding:6px 10px'><span class='p-r'>Communication Error</span></td></tr>
+</table>
+</td></tr></table>
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#eef2f6;border:1px solid #e1e7ed;margin-bottom:12px">
+<tr><td style="padding:12px 18px">
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:8px"><tr><td style="padding:0 0 6px 0;color:#4a6a8a;font-size:18px;font-weight:bold">Per-Server Reports</td></tr>
+<tr><td height="2" bgcolor="#4a6a8a" style="background:#4a6a8a;font-size:0;line-height:0">&#160;</td></tr></table>
+</td></tr></table>
+<table width='100%' cellpadding='0' cellspacing='0' border='0' style='background:#ffffff;margin-bottom:0;border:1px solid #e1e7ed'>
+<tr><td style='padding:10px 16px;border-bottom:2px solid #e1e7ed' colspan='2'>
+<a id='SRV-DB01' name='SRV-DB01'></a>
+<h3 style='color:#4a6a8a;font-size:15px;margin:0 0 2px 0'>SRV-DB01</h3>
+<table width='100%' cellpadding='0' cellspacing='0' border='0' style='margin:4px 0 6px 0'><tr><td height='2' bgcolor='#4a6a8a' style='background:#4a6a8a;font-size:0;line-height:0'>&#160;</td></tr></table>
+<div style='color:#778592;font-size:12px'>SQL production database</div>
+<div style='font-size:11px;color:#4a6a8a'>Microsoft Windows Server 2019 Datacenter</div>
+</td></tr>
+<tr><td style='padding:5px 16px;border-bottom:2px solid #e1e7ed' colspan='2'>
+<span class='p-g'>CPU: 2 with 16 cores, Avg Load %: 23</span>
+<span class='p-g'>RAM: 64.00 GB with 42.15% free</span>
+<span class='p-g'>UPTIME: 36 days 4 hrs 12 mins 5 secs</span>
+</td></tr>
+<tr><td colspan='2' style='padding:6px 16px;background:#eef2f6'><span style='font-weight:bold;color:#4a6a8a;font-size:12px'>LAST PATCHING:</span> &nbsp; <span style='font-size:12px;color:#778592'><strong>KB5046615</strong></span> &nbsp; <span style='font-size:12px;color:#778592'>2026-11-14</span></td></tr>
+<tr><td colspan='2' style='padding:8px 16px'>
+<table width='100%' cellpadding='0' cellspacing='0' border='0' style='font-size:13px'>
+<thead><tr>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Drive</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Label</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Total (GB)</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Used (GB)</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Free (GB)</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Free %</th>
+</tr></thead>
+<tbody>
+<tr><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'><strong>C:</strong></td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>System</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>120</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>72</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>48</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'><span class='d-g'>40%</span></td></tr>
+<tr><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'><strong>D:</strong></td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>Data</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>800</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>490</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>310</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'><span class='d-g'>39%</span></td></tr>
+</tbody></table></td></tr></table>
+<table width='100%' cellpadding='0' cellspacing='0' border='0'><tr><td height='16' style='font-size:0;line-height:0'>&#160;</td></tr></table><table width='100%' cellpadding='0' cellspacing='0' border='0' style='background:#ffffff;margin-bottom:0;border:1px solid #e1e7ed'>
+<tr><td style='padding:10px 16px;border-bottom:2px solid #e1e7ed' colspan='2'>
+<a id='SRV-APP01' name='SRV-APP01'></a>
+<h3 style='color:#4a6a8a;font-size:15px;margin:0 0 2px 0'>SRV-APP01</h3>
+<table width='100%' cellpadding='0' cellspacing='0' border='0' style='margin:4px 0 6px 0'><tr><td height='2' bgcolor='#4a6a8a' style='background:#4a6a8a;font-size:0;line-height:0'>&#160;</td></tr></table>
+<div style='color:#778592;font-size:12px'>Application server</div>
+<div style='font-size:11px;color:#bf4438'>Microsoft Windows Server 2016 Standard</div>
+</td></tr>
+<tr><td style='padding:5px 16px;border-bottom:2px solid #e1e7ed' colspan='2'>
+<span class='p-g'>CPU: 2 with 8 cores, Avg Load %: 67</span>
+<span class='p-r'>RAM: 32.00 GB with 9.85% free</span>
+<span class='p-g'>UPTIME: 128 days 9 hrs 40 mins 2 secs</span>
+</td></tr>
+<tr><td colspan='2' style='padding:6px 16px;background:#eef2f6'><span style='font-weight:bold;color:#4a6a8a;font-size:12px'>LAST PATCHING:</span> &nbsp; <span style='font-size:12px;color:#778592'><strong>KB5044293</strong></span> &nbsp; <span style='font-size:12px;color:#778592'>2026-10-08</span></td></tr>
+<tr><td colspan='2' style='padding:8px 16px'>
+<table width='100%' cellpadding='0' cellspacing='0' border='0' style='font-size:13px'>
+<thead><tr>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Drive</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Label</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Total (GB)</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Used (GB)</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Free (GB)</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Free %</th>
+</tr></thead>
+<tbody>
+<tr><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'><strong>C:</strong></td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>System</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>100</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>79</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>21</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'><span class='d-g'>21%</span></td></tr>
+<tr><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'><strong>D:</strong></td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>Apps</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>500</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>440</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>60</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'><span class='d-w'>12%</span></td></tr>
+</tbody></table></td></tr></table>
+<table width='100%' cellpadding='0' cellspacing='0' border='0'><tr><td height='16' style='font-size:0;line-height:0'>&#160;</td></tr></table><table width='100%' cellpadding='0' cellspacing='0' border='0' style='background:#ffffff;margin-bottom:0;border:1px solid #e1e7ed'>
+<tr><td style='padding:10px 16px;border-bottom:2px solid #e1e7ed' colspan='2'>
+<a id='SRV-FILE01' name='SRV-FILE01'></a>
+<h3 style='color:#4a6a8a;font-size:15px;margin:0 0 2px 0'>SRV-FILE01</h3>
+<table width='100%' cellpadding='0' cellspacing='0' border='0' style='margin:4px 0 6px 0'><tr><td height='2' bgcolor='#4a6a8a' style='background:#4a6a8a;font-size:0;line-height:0'>&#160;</td></tr></table>
+<div style='color:#778592;font-size:12px'>File cluster node</div>
+<div style='font-size:11px;color:#4a6a8a'>Microsoft Windows Server 2012 R2 Standard</div>
+</td></tr>
+<tr><td style='padding:5px 16px;border-bottom:2px solid #e1e7ed' colspan='2'>
+<span class='p-g'>CPU: 1 with 4 cores, Avg Load %: 12</span>
+<span class='p-g'>RAM: 16.00 GB with 31.40% free</span>
+<span class='p-r'>UPTIME: 412 days 1 hr 5 mins 44 secs</span>
+</td></tr>
+<tr><td colspan='2' style='padding:6px 16px;background:#eef2f6'><span style='font-weight:bold;color:#4a6a8a;font-size:12px'>LAST PATCHING:</span> &nbsp; <span style='font-size:12px;color:#778592'><strong>KB5034123</strong></span> &nbsp; <span style='font-size:12px;color:#778592'>2024-01-11</span></td></tr>
+<tr><td colspan='2' style='padding:8px 16px'>
+<table width='100%' cellpadding='0' cellspacing='0' border='0' style='font-size:13px'>
+<thead><tr>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Drive</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Label</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Total (GB)</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Used (GB)</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Free (GB)</th>
+<th style='background:#eef2f6;color:#4a6a8a;padding:6px 10px;text-align:center;font-weight:bold;font-size:12px;border-bottom:2px solid #d2dce5'>Free %</th>
+</tr></thead>
+<tbody>
+<tr><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'><strong>C:</strong></td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>System</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>80</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>50</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>30</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'><span class='d-g'>38%</span></td></tr>
+<tr><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'><strong>E:</strong></td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>Shares</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>2000</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>1940</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'>60</td><td style='padding:6px 10px;text-align:center;border-bottom:1px solid #e1e7ed'><span class='d-r'>3%</span></td></tr>
+</tbody></table></td></tr></table>
+<table width='100%' cellpadding='0' cellspacing='0' border='0'><tr><td height='16' style='font-size:0;line-height:0'>&#160;</td></tr></table><table width='100%' cellpadding='0' cellspacing='0' border='0' style='background:#fdf1ef;border:2px solid #bf4438;margin-bottom:0'>
+<tr><td align='center' style='padding:14px'>
+<a id='SRV-LEGACY01' name='SRV-LEGACY01'></a>
+<div style='font-size:16px;font-weight:bold;color:#4a6a8a;margin-bottom:4px'>SRV-LEGACY01</div>
+<div style='color:#778592;margin-bottom:4px'>Legacy reporting node</div>
+<div style='color:#bf4438;font-weight:bold;font-size:14px'>[!!] Communication Error</div>
+</td></tr></table>
+<table width='100%' cellpadding='0' cellspacing='0' border='0'><tr><td height='16' style='font-size:0;line-height:0'>&#160;</td></tr></table>
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:16px 0"><tr><td align="center"><a href="#Top" style="display:inline-block;padding:8px 24px;background:#4a6a8a;color:#fff;text-decoration:none;font-size:13px;font-weight:bold">^ Top of Report</a></td></tr></table>
+</body>
+</html>

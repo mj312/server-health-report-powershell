@@ -1,0 +1,16 @@
+# Local server inventory (contains internal hostnames)
+/ServerList.csv
+
+# SFTP connection profile and command script
+/*.tlp
+/sftpCommand.txt
+
+# Generated reports
+/ServerHealthReport*.html
+/RemoteSite*.html
+/*.log
+
+# Editor / OS noise
+.vscode/
+Thumbs.db
+desktop.ini
