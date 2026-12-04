@@ -186,13 +186,13 @@ if (-not $TXReportAvailable) {
 	Add-Content $ReportFileOverview "</td></tr>"
 }
 
-If((Get-ChildItem "D:\PI\SAPInterface\PIE").Length -gt 0){ ### check if the PI-SAP interface folder is not empty which means SAP batch job failed to run
-    Add-Content $ReportFileOverview "<tr><td colspan='2' style='padding:6px 10px;background:#fdf1ef;border-bottom:1px solid #e1e7ed'><span class='p-r'>D:\PI\SAPInterface\PIE is NOT empty, check PI-SAP interface</span></td></tr>"
+If((Get-ChildItem "Z:\PI\SAPInterface\IN").Length -gt 0){ ### check if the PI-SAP interface folder is not empty which means SAP batch job failed to run
+    Add-Content $ReportFileOverview "<tr><td colspan='2' style='padding:6px 10px;background:#fdf1ef;border-bottom:1px solid #e1e7ed'><span class='p-r'>Z:\PI\SAPInterface\IN is NOT empty, check PI-SAP interface</span></td></tr>"
 }
 
 #Add-Content $ReportFileOverview "<table width='75%' align='center'>"
 
-$PIBackuplog = Get-ChildItem "D:\PI\Backup"|where{!$_.PSIsContainer -and $_.CreationTime -gt $(get-date).Date}
+$PIBackuplog = Get-ChildItem "Z:\PI\Backup"|where{!$_.PSIsContainer -and $_.CreationTime -gt $(get-date).Date}
 
 if($PIBackuplog.Extension -eq '.ERROR'){
     $PIBackupStat = ($PIBackuplog|get-content |select -last 4)[0]
